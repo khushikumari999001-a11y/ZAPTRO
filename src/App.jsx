@@ -1,4 +1,8 @@
 import { BrowserRouter, Route, Routes } from "react-router-dom"
+import About from "./pages/About"
+import Cart from "./pages/Cart"
+import Products from "./pages/Products"
+import Contact from "./pages/Contact"
 import Navbar from "./components/Navbar"
 import { useEffect, useState } from "react"
 import axios from "axios"
@@ -35,10 +39,10 @@ function App() {
       />
       <Routes>
         <Route path="/" element={<div className="p-8 text-center text-gray-600">Welcome to ZAPTRO</div>} />
-        <Route path="/about" element={<div className="p-8">About page</div>} />
-        <Route path="/cart" element={<div className="p-8">Cart page</div>} />
-        <Route path="/products" element={<div className="p-8">Products page</div>} />
-        <Route path="/contact" element={<div className="p-8">Contact page</div>} />
+        <Route path="/about" element={<About />} />
+        <Route path="/cart" element={<Cart />} />
+        <Route path="/products" element={<Products />} />
+        <Route path="/contact" element={<Contact />} />
       </Routes>
     </BrowserRouter>
   )
